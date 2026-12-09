@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Fragen zur Bedienung
+    url: https://aheil.de/projects/fam-board/docs/1.3/
+    about: Viele Fragen beantwortet das Benutzerhandbuch, inklusive „Hilfe bei Problemen“.
+  - name: Installation und Update
+    url: https://aheil.de/projects/fam-board/install/
+    about: Anleitung für Hardware, Installation und Updates.

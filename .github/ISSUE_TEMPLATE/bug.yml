@@ -1,0 +1,57 @@
+name: 🐞 Fehler melden
+description: Etwas auf dem Board funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Meldung! **Alles hier ist öffentlich sichtbar** – bitte keine Namen, Termine, Passwörter oder Kalender-Links eintragen.
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options:
+        - Startseite
+        - Kalender
+        - Stundenplan
+        - Schulessen
+        - Essensplan
+        - Aufgaben
+        - Belohnungen
+        - Einstellungen / Eltern-PIN
+        - Anzeige / Bildschirm (Pi)
+        - Installation / Update
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert?
+      description: Fehlermeldungen bitte genau abschreiben. Screenshots kannst du hier hineinziehen.
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie kommt man dahin?
+      placeholder: |
+        1. Einstellungen → Essensplan
+        2. Auf „Do Abend“ tippen
+        3. …
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hast du stattdessen erwartet?
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht unter Einstellungen; vom Board aus wird sie automatisch eingetragen.
+      placeholder: 1.3.1
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät
+      description: Vom Board aus automatisch eingetragen.
+      placeholder: Kiosk (Pi) · Chromium 143 · 1920×1080

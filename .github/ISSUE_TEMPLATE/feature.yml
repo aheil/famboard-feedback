@@ -1,0 +1,42 @@
+name: 💡 Idee vorschlagen
+description: Ein Wunsch für eine neue Funktion oder eine Verbesserung
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Idee! **Alles hier ist öffentlich sichtbar** – bitte keine Namen, Termine oder Passwörter eintragen.
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options:
+        - Startseite
+        - Kalender
+        - Stundenplan
+        - Schulessen
+        - Essensplan
+        - Aufgaben
+        - Belohnungen
+        - Einstellungen / Eltern-PIN
+        - Anzeige / Bildschirm (Pi)
+        - Installation / Update
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was wünschst du dir?
+    validations:
+      required: true
+  - type: textarea
+    id: nutzen
+    attributes:
+      label: Wofür braucht ihr das?
+      description: Eine kurze Situation aus eurem Familienalltag hilft sehr.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.3.1
